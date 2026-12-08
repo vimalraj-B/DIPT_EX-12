@@ -137,20 +137,18 @@ plt.axis("off")
 plt.show()
 ```
 ### Output :
+
 ### STEP 1 : ROI Segmentation in an image using Bitwise AND :
-<img width="352" height="434" alt="82fb5407-6104-4946-a742-969092cd76d4" src="https://github.com/user-attachments/assets/9fe762b7-87ba-4741-a65b-b56fde72e64b" />
+<img width="352" height="434" alt="82fb5407-6104-4946-a742-969092cd76d4" src="https://github.com/user-attachments/assets/9fe762b7-87ba-4741-a65b-b56fde72e64b" /></br>
 
 
 <img width="352" height="434" alt="45a08970-1d1d-474d-a48d-2061ec9f6acb" src="https://github.com/user-attachments/assets/d36c4898-1b19-4720-8b06-8b1589f08420" />
 
 ### STEP 2 : Handwriting Detection in an image :
 
-<img width="389" height="410" alt="bba5bb0b-f493-4005-b3a1-81e6dfd3876c" src="https://github.com/user-attachments/assets/20b2655e-4b37-4efa-a922-1f70d8f2f553" />
+<img width="389" height="410" alt="bba5bb0b-f493-4005-b3a1-81e6dfd3876c" src="https://github.com/user-attachments/assets/20b2655e-4b37-4efa-a922-1f70d8f2f553" /></br>
 
-
-<img width="389" height="410" alt="86d7e752-26b7-4c1c-a721-660358d7ef91" src="https://github.com/user-attachments/assets/192ec84f-1189-4249-aa99-59c5b33e1be5" />
-
-
+<img width="389" height="410" alt="86d7e752-26b7-4c1c-a721-660358d7ef91" src="https://github.com/user-attachments/assets/192ec84f-1189-4249-aa99-59c5b33e1be5" /></br>
 
 <img width="389" height="410" alt="85ad9934-6430-4165-b553-df2e42774e18" src="https://github.com/user-attachments/assets/e6520e75-eb2e-4345-b3e4-0fecae5855a3" />
 
